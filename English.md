@@ -9,6 +9,7 @@ reference. For a quick feature overview see the
 ## Contents
 
 - [Getting started](#getting-started)
+- [Adjusting a claim's boundary](#adjusting-a-claims-boundary)
 - [All commands](#all-commands)
 - [Server configuration](#server-configuration)
 - [JourneyMap integration](#journeymap-integration)
@@ -21,6 +22,21 @@ reference. For a quick feature overview see the
    equivalent GUI button, then left-clicks with any held item to place polygon points and
    right-clicks (or clicks an empty area) to finish the selection.
 3. Configure members, rules, entry messages, and pricing from the same editor.
+
+## Adjusting a claim's boundary
+
+Next to **"Erweitern" / "Expand"** (for adding independent new parts), the editor has an
+**"Anpassen" / "Adjust"** button for fine-tuning an existing part block by block:
+
+1. Click **Adjust**, then left-click blocks within 15 blocks of you (any height) to toggle them
+   in or out of the claim — the affected area is colored live as you click.
+2. Right-click to end the session. You'll see a confirmation: blocks you added are charged at the
+   normal per-block price, blocks you removed are refunded at an admin-configured rate (separate
+   for main claims and sub-claims, rounded down in the server's favor). Both can happen in the
+   same session.
+
+Unlike Expand, Adjust only reshapes the *existing* part you're standing in/near — use Expand for
+adding a brand-new, independent part.
 
 ## All commands
 
@@ -64,6 +80,7 @@ hand-edit.
 | Block-tint boundary display range (chunks) | `/areaclaims config tintrange <chunks>` | 2 |
 | Per-block claim/expand price, per-rule buyout price | admin GUI only | none |
 | Price divisor ("X per N blocks") | admin GUI only | 1 |
+| Adjust refund rate (main claim / sub-claim, per removed block) | admin GUI only | none |
 | Wilderness exit message | `/areaclaims config show` toggle + text | on |
 | JourneyMap integration on/off | admin server-config GUI toggle | on (if JourneyMap installed) |
 

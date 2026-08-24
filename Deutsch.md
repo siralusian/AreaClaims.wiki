@@ -9,6 +9,7 @@ Konfigurationsreferenz. Für einen schnellen Funktionsüberblick siehe das
 ## Inhalt
 
 - [Erste Schritte](#erste-schritte)
+- [Claim-Grenze anpassen](#claim-grenze-anpassen)
 - [Alle Befehle](#alle-befehle)
 - [Server-Konfiguration](#server-konfiguration)
 - [JourneyMap-Integration](#journeymap-integration)
@@ -22,6 +23,21 @@ Konfigurationsreferenz. Für einen schnellen Funktionsüberblick siehe das
    entsprechenden GUI-Button, markiert dann per Linksklick mit einem beliebigen gehaltenen Item
    Polygon-Punkte und schließt per Rechtsklick (oder Klick auf eine leere Fläche) die Auswahl ab.
 3. Mitglieder, Regeln, Betreten-Nachrichten und Preise werden im selben Editor konfiguriert.
+
+## Claim-Grenze anpassen
+
+Neben **"Erweitern"** (für unabhängige neue Teile) gibt es im Editor einen **"Anpassen"**-Button,
+um einen bestehenden Teil block-genau nachzujustieren:
+
+1. Auf **Anpassen** klicken, dann per Linksklick Blöcke innerhalb von 15 Blöcken um dich herum
+   (unabhängig von der Höhe) ein- oder ausschalten — die betroffene Fläche wird live eingefärbt.
+2. Rechtsklick beendet die Sitzung. Es folgt eine Bestätigung: hinzugefügte Blöcke werden zum
+   normalen Preis pro Block berechnet, entfernte Blöcke zu einem vom Admin festgelegten Satz
+   zurückerstattet (getrennt für Haupt- und Unterbereiche, rundet zugunsten des Servers ab). Beides
+   kann in derselben Sitzung gleichzeitig vorkommen.
+
+Anders als Erweitern verändert Anpassen nur den *bestehenden* Teil, in/bei dem man steht — für
+einen komplett neuen, unabhängigen Teil weiterhin Erweitern nutzen.
 
 ## Alle Befehle
 
@@ -64,6 +80,7 @@ keine Konfigurationsdatei zum manuellen Bearbeiten.
 | Reichweite der Block-Einfärbung-Anzeige (Chunks) | `/areaclaims config tintrange <chunks>` | 2 |
 | Preis pro Block beim Beanspruchen/Erweitern, Freikaufpreis pro Regel | nur Admin-GUI | keiner |
 | Preis-Teiler ("X pro N Blöcke") | nur Admin-GUI | 1 |
+| Anpassen-Rückerstattungssatz (Haupt-/Unterbereich, pro entferntem Block) | nur Admin-GUI | keiner |
 | Wildnis-Austritts-Meldung | `/areaclaims config show` Umschalter + Text | an |
 | JourneyMap-Integration an/aus | Umschalter im Admin-Server-Konfigurations-Screen | an (falls JourneyMap installiert) |
 
